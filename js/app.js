@@ -377,4 +377,14 @@ function exportCSV(){
 
     link.click();
 }
+function resetData(){
+
+    localStorage.clear();
+
+    transactions = [];
+
+    displayTransactions();
+
+    location.reload();
+}
 displayTransactions();
