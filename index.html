@@ -11,11 +11,11 @@
 <div class="sidebar">
 <h2>ExpensePro</h2>
 <ul>
-    <li><a href="#">Dashboard</a></li>
-    <li><a href="#">Transactions</a></li>
-    <li><a href="#">Reports</a></li>
-    <li><a href="#">Budget</a></li>
-    <li><a href="#">Settings</a></li>
+    <li><a href="#dashboard">Dashboard</a></li>
+    <li><a href="#transactions">Transactions</a></li>
+    <li><a href="#reports">Reports</a></li>
+    <li><a href="#budget">Budget</a></li>
+    <li><a href="#settings">Settings</a></li>
 </ul>
 <button onclick="toggleDarkMode()">🌙  Mode</button>
 <button onclick="exportCSV()">
@@ -27,14 +27,14 @@
 </div>
 <div class="main">
 <h1>Finance Dashboard</h1>
-<div class="cards">
+<div class="cards" id="dashboard">
 <div class="card"><h3>Balance</h3><p id="balance">₹0</p></div>
 <div class="card"><h3>Income</h3><p id="income">₹0</p></div>
 <div class="card"><h3>Expense</h3><p id="expense">₹0</p></div>
 <div class="card"><h3>Savings</h3><p id="savings">₹0</p></div>
 </div>
 
-<div class="transaction-form">
+<div class="transaction-form" >
     <h2>Add Transaction</h2>
 
     <input type="text" id="description" placeholder="Description">
@@ -66,7 +66,7 @@
         >
     </div>
 
-    <div class="transaction-table">
+    <div class="transaction-table" id="transaction">
 
         <div class="table-head">
             <span>Description</span>
@@ -81,12 +81,12 @@
 
 </div>
 
-<div class="chart-container">
+<div class="chart-container" id="reports">
     <h2>Expense Analytics</h2>
     <canvas id="expenseChart"></canvas>
 </div>
 
-<div class="budget-card">
+<div class="budget-card" id="budget">
 
     <h2>💰 Monthly Budget</h2>
 
@@ -116,7 +116,7 @@
     </div>
 
 </div>
-    <div class="report-card">
+    <div class="report-card" id="settings">
 
     <h2>📊 Financial Summary</h2>
 
@@ -140,6 +140,7 @@
     </div>
 
 </div>
+
 
     </div>
 
